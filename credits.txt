@@ -1,0 +1,26 @@
+锦绣梨园 · 清宫戏衣数字展厅
+
+戏衣形制、图案及材质参考
+Jingyuan Ren, Yunfeng Shu, Shu Yang, Beibei Zhang, Zhaohui Yang, Na Liu, and Zhiming Liu.
+Digital Reconstruction and Motion-Based Interactive Presentation of Qing Dynasty Court Opera Costumes.
+ACM Journal on Computing and Cultural Heritage (2026). https://doi.org/10.1145/3842671
+© 2026 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+embroidery.webp 为所提供论文图 3 的纹样列，图 2、4、5 用作造型参照。
+
+屏风选用王希孟《千里江山图》局部
+https://commons.wikimedia.org/wiki/File:A_Thousand_Li_of_Rivers_and_Mountains_Section_1.jpg
+
+字体 Ma Shan Zheng、Noto Serif SC，图标 Lucide，渲染 Three.js。
+展厅配乐为程序合成的五声音阶旋律。
+
+福星衣以 Blender 重建，参考论文图 2、4、5。嵌入的正龙及行龙图案取自图 3。云纹、垂饰、织带与水脚等为演绎绘制。
+
+三星衣穿戴版使用 MakeHuman Community 的 MPFB 基础网格与成年男性形态数据，素材许可 CC0，见 licenses/mpfb.md。
+https://github.com/makehumancommunity/mpfb2/tree/232321450cb8f1090efb30dd70465c6749dc94d6
+模特面部依据原创 AI 生成的虚构成年男性肖像制作，Blender 调整五官并烘焙皮肤材质。束髻冠簪、内领、舞台靴和垂袖姿态均在本项目中制作。
+
+穿戴版建模流程参考 Yu 等的 VisHanfu，ACM Multimedia 2024，第 3.3 节与图 4。
+https://doi.org/10.1145/3664647.3681353
+冠簪为本项目设计的舞台造型，未按特定朝代考据。
+
+禄星衣和寿星衣参照论文图 2、4、5 调整衣片轮廓与领襟，采用图 3 的部分牡丹、石榴和寿字纹。其余散花、织纹及边饰为演绎绘制。

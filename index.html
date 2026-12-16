@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#170b08" />
+    <link rel="icon" href="./favicon.svg" />
+    <title>锦绣梨园 · 清宫戏衣数字展厅</title>
+    <script type="module" crossorigin src="./assets/index-BrxPSLmz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D_ZzUc8k.css">
+  </head>
+  <body>
+    <main id="museum">
+      <canvas id="view" aria-label="三维戏衣，可拖动旋转，滚轮或双指缩放"></canvas>
+      <div class="shade"></div>
+      <header>
+        <div class="brand">
+          <svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+              d="M4 4H50V50H4zM7 7H47V47H7zM9 16L20 12L27 16L34 12L45 16V27H37V22H34L39 42H15L20 22H17V27H9ZM13 15V27M41 15V27M20 12L31 23M34 12L20 26M20 27H34M17 37H37M27 27V37"
+            />
+          </svg>
+          <div>锦绣梨园<small>清宫戏衣数字展厅</small></div>
+        </div>
+        <nav>
+          <button data-mode="4">全景展厅</button><button data-mode="0" class="on">戏衣鉴赏</button
+          ><button data-mode="1">纹样工坊</button><button data-mode="2">戏衣表演</button>
+        </nav>
+        <div class="system">
+          <button id="sound" title="播放配乐" data-i="sound"></button
+          ><button id="full" title="全屏" data-i="full"></button>
+        </div>
+      </header>
+      <div id="tour" hidden>
+        <h2>福 禄 寿 · 三星衣</h2>
+        <p>点选戏衣，近看形制与纹样</p>
+      </div>
+      <section id="label">
+        <h1><span id="title"></span><i>清宫</i></h1>
+        <div class="flourish">
+          <b></b
+          ><svg width="55" height="16" viewBox="0 0 55 16" fill="none" stroke="currentColor">
+            <path
+              d="M0 8H10Q13 2 17 8Q23 15 27 3Q31 15 37 8Q41 2 44 8H55M20 5L27 0L34 5M20 11L27 16L34 11"
+            /></svg
+          ><b></b>
+        </div>
+        <p id="copy"></p>
+        <button id="read" class="outlined">
+          <span data-i="book"></span>形制与纹样<span data-i="next"></span>
+        </button>
+      </section>
+      <section id="details" class="paper" hidden></section>
+      <section id="studio" class="paper" hidden>
+        <h2>纹样工坊</h2>
+        <div id="zones" class="segments"></div>
+        <div id="patterns"></div>
+        <div id="drawbox" hidden>
+          <canvas id="draw" width="424" height="424"></canvas><button id="clear">清空</button>
+        </div>
+        <div id="inks"></div>
+        <label
+          >大小<input id="size" type="range" min="40" max="140" value="100" /><output
+            >100%</output
+          ></label
+        >
+        <label
+          >角度<input id="angle" type="range" min="-180" max="180" value="0" /><output
+            >0°</output
+          ></label
+        >
+        <label
+          >平铺<input id="repeat" type="range" min="1" max="4" value="1" /><output>1 × 1</output></label
+        >
+        <div class="actions">
+          <button id="undo">还原</button><button id="export">导出纹样</button
+          ><button id="save" class="gold">保存设计</button>
+        </div>
+        <div id="history"></div>
+      </section>
+      <section id="stage" class="paper" hidden>
+        <h2>戏衣表演</h2>
+        <p id="gesture"></p>
+        <div class="segments" id="moves"></div>
+      </section>
+      <div class="tools">
+        <button title="模特穿戴" data-i="person" aria-pressed="true" id="mannequin"></button>
+        <button title="放大" data-i="plus" id="zoomIn"></button
+        ><button title="缩小" data-i="minus" id="zoomOut"></button>
+        <button title="回到正面" data-i="reset" id="reset"></button
+        ><button title="微风" data-i="wind" id="wind" aria-pressed="false"></button
+        ><button title="自动旋转" data-i="orbit" id="spin"></button>
+      </div>
+      <footer>
+        <div class="guide"><span data-i="hand"></span>拖动旋转<span data-i="mouse"></span>滚轮缩放</div>
+        <div id="switch">
+          <button id="prev" title="上一件" data-i="prev"></button>
+          <div id="list"></div>
+          <button id="next" title="下一件" data-i="next"></button>
+        </div>
+        <button id="capture"><span data-i="camera"></span>保存画面</button>
+        <a id="paper-source" href="https://doi.org/10.1145/3842671" target="_blank" rel="noopener noreferrer">
+          参考论文《清代宫廷戏衣数字重建与体感交互展示》
+        </a>
+      </footer>
+      <div id="toast" role="status"></div>
+      <div id="loading">正在布展…</div>
+    </main>
+  </body>
+</html>
